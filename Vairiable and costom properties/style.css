@@ -1,0 +1,14 @@
+.container {
+    display: flex;
+}
+:root {
+    --danger-color:red;
+    --primary-color:rgb(0, 0, 0);
+}
+
+.box {
+    width: 200px;
+    height: 200px;
+    border: 2px solid var(--primary-color);
+    background-color: var(--danger-color);
+}

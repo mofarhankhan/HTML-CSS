@@ -1,0 +1,18 @@
+.loder{
+    height: 50px;
+    width: 50px;
+    /* background-color: aqua; */
+    border-radius: 50%;
+    border: yellow 20px solid;
+    border-top: 20px solid rgb(121, 69, 69);
+    animation:  spinanimate 3s ease-in-out infinite normal;
+    
+}
+@keyframes spinanimate {
+    0% {
+    transform: rotate(0deg);
+    }
+    100% {
+        transform:rotate( 360deg);
+    }
+}

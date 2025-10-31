@@ -1,0 +1,22 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    color: white;
+}
+#naavbar{
+    height: 60px;
+    width: 100%;
+    background-color: black;
+    border: 2px solid white;
+}
+#logo{
+    color: orange;
+    font-size: 25px;
+}
+button{
+    background: #f08804;  
+}
+a {
+    margin-right: 200px;
+    text-decoration: none;
+}

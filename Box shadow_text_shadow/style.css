@@ -1,0 +1,16 @@
+body {
+    background-color: antiquewhite;
+    margin: 0;
+    padding: 0;
+
+}
+.container {
+    display: flex;
+}
+.card {
+    text-align: center;
+    /* border: 2px solid black; */
+    background-color: burlywood;
+    box-shadow: 10px 20px 10px rgb(9, 254, 25);
+    margin: 23px 5px;
+}

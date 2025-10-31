@@ -1,0 +1,53 @@
+:root {
+    --bgc:yellow;
+    --content-color:blue;
+}
+
+
+.container {
+    background-color: var(--bgc);
+}
+.box {
+    position: relative;
+    background-color: var(--content-color);
+    border: 2px solid black ;
+    height: 250px;
+    width: 250px;
+    animation: farhan2 3s ease-in  infinite ;
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+}
+@keyframes farhan2 {
+    0% {
+       top: 0px;
+       left: 0px;
+    }
+    25% {
+        top: 250px;
+        left: 0px;
+
+    }
+    50% {
+        top: 250px;
+       left: 250px;
+
+    }
+    75% {
+        top: 0px;
+        left: 250px;
+
+    }
+    100% {
+        top: 0px;
+       left: 500px;
+
+    }
+}
+
+@keyframes farhan1 {
+    from {
+        width: 200px;
+    }
+    to {
+        width: 1400px;
+    }
+}

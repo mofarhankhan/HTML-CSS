@@ -1,0 +1,35 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+#navbaar{
+    height: 60px;
+    width: 100%;
+    background-color: black;
+    color: white;
+    justify-content: space-around;
+    display: flex;
+    position: fixed;
+    top: 0px;
+}
+#logo{
+    font-size: 25px;
+    color: orange;
+}
+a{
+    text-decoration: none;
+    color: white;
+   
+}
+a:hover{
+    color: red;
+}
+input{
+    height:20px;
+}
+button{
+    height: 20px;
+}
+h1{
+    background-color: pink;
+}

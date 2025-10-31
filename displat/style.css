@@ -1,0 +1,47 @@
+
+.contentbox{
+    height: 100px;
+    width: 100px;
+    background: gray;
+    border: 2px solid black;
+    display: inline-block;
+}
+#naavbar{
+    height: 60px;
+    width: 100%;
+    background-color: black;
+    border: 2px solid white;
+    color: white;
+}
+#logo{
+    color: orange;
+    font-size: 25px;
+}
+button{
+    background: #f08804;
+}
+a {
+    margin-right: 200px;
+    text-decoration: none;
+    color: white;
+}
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+
+#box1{
+    background-color: rgba(255, 0, 0, 0.5);
+    height: 607px;
+    width: 800px;
+}
+#box2{
+    background-color: rgba(0, 255, 0, 0.5);
+    height: 607px;
+    width: 750px;
+}
+/* #box3{
+    background-color: rgba(0, 0, 255, 0.5);
+    display: flex;
+} */

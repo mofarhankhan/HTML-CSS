@@ -1,0 +1,33 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+html,body{
+   height: 100%;
+   width: 100%; 
+}
+#main{
+    height: 65%;
+    width: 13%;
+    background: #000;
+}
+div{
+    background: #caacac;
+    height: 100px;
+    width: 100px;
+    color: rgb(234, 234, 234);
+    border-radius: 50%;
+}
+#red{
+    background: red;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+#yellow{
+    background: yellow;
+    margin-bottom: 10px;
+}
+#green{
+    background: green;
+    margin-bottom: 10px;
+}

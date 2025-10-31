@@ -1,0 +1,20 @@
+div{
+    height: 200px;
+    width: 200px;
+    background-color: pink;
+    border: 2px solid black;
+    transition-property: all;
+    transition: 2s;
+    transition-timing-function: ease-in;
+
+}
+div:hover{
+    background-color: aqua;
+    color:brown;
+    border: 2px solid brown;
+    font-size: 60px;
+    transform: translate(400px);
+}
+div:active{
+    background-color: antiquewhite;
+}
